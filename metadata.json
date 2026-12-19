@@ -1,0 +1,6 @@
+{
+  "name": "ClinicPlan India",
+  "description": "Interactive feasibility, financial modeling, architectural layout, regulatory compliance, and 20-module business plan studio for launching profitable, patient-centric medical clinics in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
